@@ -1,0 +1,3 @@
+# Ignoramos el archivo .vscode
+.vscode/
+*.yml
